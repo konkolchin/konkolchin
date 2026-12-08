@@ -1,7 +1,7 @@
 # Konstantin Kolchin
 
-C++ and GPU work. Current work adds AMD HIP to open-source libraries
-(Milvus, open-DARTS, 2D3D-TI-FD-RTM, Madagascar).
+C++, LM and GPU work. Current work adds AMD HIP to open-source libraries
+(Milvus, open-DARTS, 2D3D-TI-FD-RTM, Madagascar, openLBMPM, Deepwave).
 
 ## GPU, HPC & scientific computing
 
