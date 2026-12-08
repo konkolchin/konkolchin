@@ -28,7 +28,7 @@ C++, LM and GPU work. Current work adds AMD HIP to open-source libraries
 |---|---|
 | [renju](https://github.com/konkolchin/renju) | Renju five-in-a-row: HTML5/JS, Android WebView, optional Gemini robot |
 | [Asteroids](https://github.com/konkolchin/Asteroids) | Atari Asteroids clone |
-| [DentalCariesDetector](https://github.com/konkolchin/DentalCariesDetector) | Chest X-ray U-Net (public demo repo) |
+| [DentalCariesDetector](https://github.com/konkolchin/DentalCariesDetector) | Automatic caries detection on panoramic dental X-rays using a PyTorch U-Net |
 | [dashboard-site](https://github.com/konkolchin/dashboard-site) | Interactive dashboard (HTML/CSS/JS) |
 | [blog-site](https://github.com/konkolchin/blog-site) | Responsive blog template |
 | [ecommerce-site](https://github.com/konkolchin/ecommerce-site) | E-commerce front-end demo |
